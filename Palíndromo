@@ -1,0 +1,14 @@
+def es_palindromo(texto):
+    texto = texto.replace(" ", "").lower()
+    # Comparamos carácter por carácter desde ambos extremos
+    for i in range(len(texto)//2):
+        if texto[i] != texto[-(i+1)]:
+            return False
+    return True
+
+palabra = input("Ingresa una palabra o frase: ")
+
+if es_palindromo(palabra):
+    print(f'"{palabra}" es un palíndromo.')
+else:
+    print(f'"{palabra}" no es un palíndromo.')
